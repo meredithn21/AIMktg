@@ -1,4 +1,4 @@
-# AIMktg: a voice-profile extension for Humanizer
+# New skill: a voice-profile extension for Humanizer
 
 This repository holds my work for **Expedition 3: Extend & Defend** in MKTG 6258, AI Applications in Marketing Strategy. I took an existing open-source Claude skill, made one change to it, and tested the original against my version.
 
